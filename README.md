@@ -29,7 +29,7 @@ class PujaSridhar:
         self.role = "AI Engineer & Data Engineer"
         self.education = "MS Computer Science @ Rutgers University (Jan 2026)"
         self.location = "San Jose, CA"
-        self.currently_building = ["Causal Crew", "a local model for Cogsworth"]
+        self.currently_building = ["Agent Black Box", "Causal Crew", "a local model for Cogsworth"]
         self.currently_learning = ["Running small LLMs locally (Qwen + transformers.js)"]
         self.interests = ["Agentic AI", "RAG", "Data Engineering", "Systems Programming", "AI Ethics"]
     
@@ -44,6 +44,8 @@ class PujaSridhar:
 ---
 
 ## Current Focus
+
+**Agent Black Box**: Coding agents already write a trace of every run. Agent Black Box reads that file, from Claude Code or Codex CLI, and shows what the run cost, where the money went and where the agent wasted effort, with no SDK and no model calls. I checked it against 5,763 agent runs whose waste a published study had labelled: 82% of the turns it flags were waste by the study's own judge (89.5% for retry loops), and the whole set ran in under six seconds. It catches only part of the waste, and the README says so. It can also run as a Claude Code hook that stops a retry loop while it is happening.
 
 **Causal Crew**: When a business metric suddenly moves, Causal Crew first checks whether the number can be trusted at all. If it can, each lead gets its own investigator agent and a deterministic judge weighs the evidence. It made the top 5 at the Data & AI Hackathon 2026, where I presented it.
 
@@ -145,6 +147,7 @@ certifications:
 
 | Project | Description | Tech Stack |
 |:--------|:------------|:-----------|
+| [**Agent Black Box**](https://github.com/PujaSridhar/agent-blackbox) | Reads the trace a coding agent already writes and shows cost and wasted work. 82% of what it flags matched a published study's waste labels across 5,763 runs | Python, DuckDB |
 | [**Causal Crew**](https://github.com/PujaSridhar/CausalCrew) | Checks whether a moved metric is real, then sends an investigator agent after each lead. Top 5 at the Data & AI Hackathon 2026 | Python, FastAPI, Gemini, Cognee |
 | [**Engineering Impact Dashboard**](https://github.com/PujaSridhar/posthog-impact-dashboard) | Turns raw GitHub activity into a fair, comparable impact score, with leaderboards and trend charts | Airflow, dbt, PostgreSQL, FastAPI, Redis, React |
 | [**LocalLens**](https://github.com/PujaSridhar/LocalLens) | Search by what you mean, not by keyword: one agent reads your request, another ranks live venues against it | FastAPI, React, Groq, Google Places |
