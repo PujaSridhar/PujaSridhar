@@ -21,15 +21,15 @@
 
 ## About Me
 
-I finished my **MS in Computer Science at Rutgers University** in January 2026 and I'm now based in **San Jose, CA**. I work across **AI, data engineering, and systems**. I believe in building clean, reproducible, and scalable solutions not just models that work, but **systems that last**.
+I finished my **MS in Computer Science at Rutgers University** in January 2026 and I'm now based in **Bengaluru, India**. I work across **AI, data engineering, and systems**. I believe in building clean, reproducible, and scalable solutions not just models that work, but **systems that last**.
 
 ```python
 class PujaSridhar:
     def __init__(self):
         self.role = "AI Engineer & Data Engineer"
         self.education = "MS Computer Science @ Rutgers University (Jan 2026)"
-        self.location = "San Jose, CA"
-        self.currently_building = ["Agent Black Box", "Causal Crew", "a local model for Cogsworth"]
+        self.location = "Bengaluru, India"
+        self.currently_building = ["Agent Black Box", "Causal Crew"]
         self.currently_learning = ["Running small LLMs locally (Qwen + transformers.js)"]
         self.interests = ["Agentic AI", "RAG", "Data Engineering", "Systems Programming", "AI Ethics"]
     
@@ -51,7 +51,7 @@ class PujaSridhar:
 
 **Data Pipelines & Analytics**: I built the Engineering Impact Dashboard end to end. Airflow pulls from GitHub every day, dbt shapes the data in PostgreSQL, FastAPI serves it with Redis caching, and a React dashboard shows the scores. The interesting part wasn't the stack, it was deciding what to measure.
 
-**Cogsworth Protocol**: My portfolio is a terminal you can type into. It runs three systems demos I wrote in C and compiled to WebAssembly (a memory allocator, a mini shell and a thread scheduler), and an assistant, Cogsworth, that answers from my actual work. I'm building a local model for it (Qwen + transformers.js) to replace Gemini and Pinecone.
+**Cogsworth Protocol**: My portfolio is a terminal you can type into. It runs three systems demos I wrote in C and compiled to WebAssembly (a memory allocator, a mini shell and a thread scheduler), and an assistant, Cogsworth, that answers from my actual work. I fine-tuned my own 0.5B model for it, and visitors can switch it on in place of the default Gemini assistant.
 
 **Agentic AI Applications**: LocalLens finds places by what you mean, so "a cozy cafe with good wifi" doesn't return every coffee shop nearby. LexAI runs five agents over a contract and suggests counter-wording in 15–25 seconds.
 
