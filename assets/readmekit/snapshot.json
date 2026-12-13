@@ -1,50 +1,49 @@
 {
- "_note": "Preview snapshot built 2026-12-13 from public search data; since is unknown here, the action reads it from the account.",
  "clock": {
   "counts": [
    25,
    13,
    3,
    57,
-   83,
+   89,
    86,
-   71,
+   73,
    54
   ],
-  "sample": 392,
+  "sample": 400,
   "slot_hours": 3
  },
- "commits_30d": 128,
- "commits_year": 382,
+ "commits_30d": 196,
+ "commits_year": 393,
  "generated": "2026-12-13",
  "languages": [
   {
    "name": "Python",
-   "share": 0.6262117199876744
+   "share": 0.6601024675134703
   },
   {
    "name": "JavaScript",
-   "share": 0.21470749686590423
+   "share": 0.19079436501210728
   },
   {
    "name": "TypeScript",
-   "share": 0.08530148198685686
+   "share": 0.07525456697320684
   },
   {
    "name": "Swift",
-   "share": 0.05072881755991514
+   "share": 0.045078875565318206
   },
   {
    "name": "Shell",
-   "share": 0.009251279316464427
+   "share": 0.013576099295324285
   },
   {
    "name": "C",
-   "share": 0.0074970019474587465
+   "share": 0.0066620204088787445
   },
   {
    "name": "other",
-   "share": 0.006302202335726107
+   "share": 0.008531605231694328
   }
  ],
  "last_commit": {
@@ -192,7 +191,7 @@
    "stars": 0
   },
   "pujasridhar": {
-   "pushed_at": "2026-12-04T14:55:49Z",
+   "pushed_at": "2026-12-13T14:48:21Z",
    "stars": 1
   },
   "pujasridhar.github.io": {
@@ -205,6 +204,10 @@
   },
   "reading-aid": {
    "pushed_at": "2026-12-10T13:11:39Z",
+   "stars": 0
+  },
+  "readmekit": {
+   "pushed_at": "2026-12-13T14:31:02Z",
    "stars": 0
   },
   "reprobot": {
@@ -232,10 +235,14 @@
    "stars": 0
   }
  },
- "repos_total": 36,
- "since": null,
+ "repos_total": 37,
+ "since": "2022",
  "stars": 11,
  "weeks": [
+  {
+   "count": 49,
+   "start": "2026-06-14"
+  },
   {
    "count": 0,
    "start": "2026-06-21"
@@ -245,11 +252,11 @@
    "start": "2026-06-28"
   },
   {
-   "count": 1,
+   "count": 4,
    "start": "2026-07-05"
   },
   {
-   "count": 7,
+   "count": 5,
    "start": "2026-07-12"
   },
   {
@@ -281,7 +288,7 @@
    "start": "2026-08-30"
   },
   {
-   "count": 34,
+   "count": 35,
    "start": "2026-09-06"
   },
   {
@@ -289,27 +296,27 @@
    "start": "2026-09-13"
   },
   {
-   "count": 25,
+   "count": 27,
    "start": "2026-09-20"
   },
   {
-   "count": 2,
+   "count": 3,
    "start": "2026-09-27"
   },
   {
-   "count": 0,
+   "count": 1,
    "start": "2026-10-04"
   },
   {
-   "count": 36,
+   "count": 37,
    "start": "2026-10-11"
   },
   {
-   "count": 9,
+   "count": 13,
    "start": "2026-10-18"
   },
   {
-   "count": 13,
+   "count": 14,
    "start": "2026-10-25"
   },
   {
@@ -317,11 +324,11 @@
    "start": "2026-11-01"
   },
   {
-   "count": 6,
+   "count": 7,
    "start": "2026-11-08"
   },
   {
-   "count": 43,
+   "count": 70,
    "start": "2026-11-15"
   },
   {
@@ -329,15 +336,15 @@
    "start": "2026-11-22"
   },
   {
-   "count": 55,
+   "count": 77,
    "start": "2026-11-29"
   },
   {
-   "count": 28,
+   "count": 39,
    "start": "2026-12-06"
   },
   {
-   "count": 2,
+   "count": 10,
    "start": "2026-12-13"
   }
  ]
