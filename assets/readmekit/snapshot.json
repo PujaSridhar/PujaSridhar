@@ -1,0 +1,344 @@
+{
+ "_note": "Preview snapshot built 2026-12-13 from public search data; since is unknown here, the action reads it from the account.",
+ "clock": {
+  "counts": [
+   25,
+   13,
+   3,
+   57,
+   83,
+   86,
+   71,
+   54
+  ],
+  "sample": 392,
+  "slot_hours": 3
+ },
+ "commits_30d": 128,
+ "commits_year": 382,
+ "generated": "2026-12-13",
+ "languages": [
+  {
+   "name": "Python",
+   "share": 0.6262117199876744
+  },
+  {
+   "name": "JavaScript",
+   "share": 0.21470749686590423
+  },
+  {
+   "name": "TypeScript",
+   "share": 0.08530148198685686
+  },
+  {
+   "name": "Swift",
+   "share": 0.05072881755991514
+  },
+  {
+   "name": "Shell",
+   "share": 0.009251279316464427
+  },
+  {
+   "name": "C",
+   "share": 0.0074970019474587465
+  },
+  {
+   "name": "other",
+   "share": 0.006302202335726107
+  }
+ ],
+ "last_commit": {
+  "date": "2026-12-08T15:32:46.000+05:30",
+  "repo": "magicgarment"
+ },
+ "log": [
+  {
+   "date": "2026-12-08",
+   "message": "Paper references checked against arXiv, CVF, OpenReview and dblp",
+   "repo": "magicgarment"
+  },
+  {
+   "date": "2026-12-08",
+   "message": "First paper draft: method, experiments with the current results, TODOs for the rest",
+   "repo": "magicgarment"
+  },
+  {
+   "date": "2026-12-07",
+   "message": "Let the release build survive duckdb being optional",
+   "repo": "agent-blackbox"
+  },
+  {
+   "date": "2026-12-07",
+   "message": "Restore all twenty OpenAI rates, and start a changelog",
+   "repo": "agent-blackbox"
+  },
+  {
+   "date": "2026-12-07",
+   "message": "Add a blog: Markdown posts, static pages, RSS feed",
+   "repo": "PujaSridhar.github.io"
+  },
+  {
+   "date": "2026-12-04",
+   "message": "Regenerate embeddings for FinSight",
+   "repo": "PujaSridhar.github.io"
+  }
+ ],
+ "login": "PujaSridhar",
+ "prs_merged": 65,
+ "prs_total": 69,
+ "repos": {
+  "agent-blackbox": {
+   "pushed_at": "2026-12-07T17:15:49Z",
+   "stars": 0
+  },
+  "ai-neighborhood-watch": {
+   "pushed_at": "2026-01-07T18:24:50Z",
+   "stars": 0
+  },
+  "ai-project1": {
+   "pushed_at": "2024-08-07T16:48:42Z",
+   "stars": 0
+  },
+  "ai-project2": {
+   "pushed_at": "2024-08-07T09:20:06Z",
+   "stars": 0
+  },
+  "ai-project3": {
+   "pushed_at": "2024-07-31T16:29:01Z",
+   "stars": 0
+  },
+  "algorithmic-transformation": {
+   "pushed_at": "2024-08-02T16:08:35Z",
+   "stars": 0
+  },
+  "causalcrew": {
+   "pushed_at": "2026-09-15T23:14:50Z",
+   "stars": 0
+  },
+  "credit_card_fraud_detection": {
+   "pushed_at": "2023-01-05T09:14:23Z",
+   "stars": 0
+  },
+  "data-analysis-using-spss": {
+   "pushed_at": "2024-08-02T16:32:31Z",
+   "stars": 0
+  },
+  "emotion-recognition-using-facial-expressions": {
+   "pushed_at": "2023-01-05T14:49:23Z",
+   "stars": 0
+  },
+  "false-summit": {
+   "pushed_at": "2026-07-13T05:42:54Z",
+   "stars": 0
+  },
+  "finsight": {
+   "pushed_at": "2026-12-04T16:54:00Z",
+   "stars": 0
+  },
+  "flappy-bird-": {
+   "pushed_at": "2022-04-03T11:51:06Z",
+   "stars": 0
+  },
+  "food-production-verification": {
+   "pushed_at": "2022-10-14T11:44:21Z",
+   "stars": 0
+  },
+  "graveyard-shift": {
+   "pushed_at": "2026-10-31T22:32:36Z",
+   "stars": 0
+  },
+  "kidney-stone-detection": {
+   "pushed_at": "2023-01-05T14:14:07Z",
+   "stars": 0
+  },
+  "leads-api": {
+   "pushed_at": "2026-12-02T17:00:27Z",
+   "stars": 0
+  },
+  "lexai": {
+   "pushed_at": "2026-04-04T00:44:49Z",
+   "stars": 0
+  },
+  "locallens": {
+   "pushed_at": "2026-04-06T19:43:36Z",
+   "stars": 0
+  },
+  "magicgarment": {
+   "pushed_at": "2026-12-09T09:14:36Z",
+   "stars": 0
+  },
+  "monsters-ink.": {
+   "pushed_at": "2026-09-26T22:36:19Z",
+   "stars": 1
+  },
+  "multilingual-health-misinformation-detection": {
+   "pushed_at": "2025-08-26T19:13:18Z",
+   "stars": 0
+  },
+  "neetcode-submissions": {
+   "pushed_at": "2026-04-18T21:07:13Z",
+   "stars": 0
+  },
+  "notary": {
+   "pushed_at": "2026-10-11T23:11:27Z",
+   "stars": 0
+  },
+  "posthog-impact-dashboard": {
+   "pushed_at": "2026-05-31T15:20:24Z",
+   "stars": 0
+  },
+  "profit-prediction-of-50-startups": {
+   "pushed_at": "2024-08-07T09:26:32Z",
+   "stars": 0
+  },
+  "pujasridhar": {
+   "pushed_at": "2026-12-04T14:55:49Z",
+   "stars": 1
+  },
+  "pujasridhar.github.io": {
+   "pushed_at": "2026-12-13T11:49:40Z",
+   "stars": 10
+  },
+  "quarantine-wristband-": {
+   "pushed_at": "2022-04-03T11:47:53Z",
+   "stars": 0
+  },
+  "reading-aid": {
+   "pushed_at": "2026-12-10T13:11:39Z",
+   "stars": 0
+  },
+  "reprobot": {
+   "pushed_at": "2026-10-09T18:26:37Z",
+   "stars": 0
+  },
+  "second-guess": {
+   "pushed_at": "2026-09-22T03:10:49Z",
+   "stars": 0
+  },
+  "sentiment-analysis-of-movie-reviews": {
+   "pushed_at": "2023-01-05T14:51:10Z",
+   "stars": 0
+  },
+  "showing-day-planner": {
+   "pushed_at": "2026-12-02T17:00:30Z",
+   "stars": 0
+  },
+  "silhouette": {
+   "pushed_at": "2026-11-21T00:28:33Z",
+   "stars": 0
+  },
+  "wellness-engine": {
+   "pushed_at": "2025-09-21T17:21:22Z",
+   "stars": 0
+  }
+ },
+ "repos_total": 36,
+ "since": null,
+ "stars": 11,
+ "weeks": [
+  {
+   "count": 0,
+   "start": "2026-06-21"
+  },
+  {
+   "count": 0,
+   "start": "2026-06-28"
+  },
+  {
+   "count": 1,
+   "start": "2026-07-05"
+  },
+  {
+   "count": 7,
+   "start": "2026-07-12"
+  },
+  {
+   "count": 0,
+   "start": "2026-07-19"
+  },
+  {
+   "count": 0,
+   "start": "2026-07-26"
+  },
+  {
+   "count": 0,
+   "start": "2026-08-02"
+  },
+  {
+   "count": 0,
+   "start": "2026-08-09"
+  },
+  {
+   "count": 0,
+   "start": "2026-08-16"
+  },
+  {
+   "count": 0,
+   "start": "2026-08-23"
+  },
+  {
+   "count": 0,
+   "start": "2026-08-30"
+  },
+  {
+   "count": 34,
+   "start": "2026-09-06"
+  },
+  {
+   "count": 2,
+   "start": "2026-09-13"
+  },
+  {
+   "count": 25,
+   "start": "2026-09-20"
+  },
+  {
+   "count": 2,
+   "start": "2026-09-27"
+  },
+  {
+   "count": 0,
+   "start": "2026-10-04"
+  },
+  {
+   "count": 36,
+   "start": "2026-10-11"
+  },
+  {
+   "count": 9,
+   "start": "2026-10-18"
+  },
+  {
+   "count": 13,
+   "start": "2026-10-25"
+  },
+  {
+   "count": 0,
+   "start": "2026-11-01"
+  },
+  {
+   "count": 6,
+   "start": "2026-11-08"
+  },
+  {
+   "count": 43,
+   "start": "2026-11-15"
+  },
+  {
+   "count": 0,
+   "start": "2026-11-22"
+  },
+  {
+   "count": 55,
+   "start": "2026-11-29"
+  },
+  {
+   "count": 28,
+   "start": "2026-12-06"
+  },
+  {
+   "count": 2,
+   "start": "2026-12-13"
+  }
+ ]
+}
