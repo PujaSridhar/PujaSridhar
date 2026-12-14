@@ -4,53 +4,58 @@
    25,
    13,
    3,
-   57,
-   89,
-   86,
-   73,
-   54
+   56,
+   90,
+   90,
+   68,
+   55
   ],
   "sample": 400,
   "slot_hours": 3
  },
- "commits_30d": 196,
- "commits_year": 393,
- "generated": "2026-12-13",
+ "commits_30d": 211,
+ "commits_year": 403,
+ "generated": "2026-12-14",
  "languages": [
   {
    "name": "Python",
-   "share": 0.6601024675134703
+   "share": 0.6619698515230662
   },
   {
    "name": "JavaScript",
-   "share": 0.19079436501210728
+   "share": 0.18917474058189726
   },
   {
    "name": "TypeScript",
-   "share": 0.07525456697320684
+   "share": 0.074615742366689
   },
   {
    "name": "Swift",
-   "share": 0.045078875565318206
+   "share": 0.04469620782695311
   },
   {
    "name": "Shell",
-   "share": 0.013576099295324285
+   "share": 0.01447880844473798
   },
   {
    "name": "C",
-   "share": 0.0066620204088787445
+   "share": 0.006605467527937565
   },
   {
    "name": "other",
-   "share": 0.008531605231694328
+   "share": 0.008459181728718845
   }
  ],
  "last_commit": {
-  "date": "2026-12-08T15:32:46.000+05:30",
-  "repo": "magicgarment"
+  "date": "2026-12-13T21:01:58.000+05:30",
+  "repo": "PujaSridhar.github.io"
  },
  "log": [
+  {
+   "date": "2026-12-13",
+   "message": "Blog: date the FinSight post 13 December, the day it went live",
+   "repo": "PujaSridhar.github.io"
+  },
   {
    "date": "2026-12-08",
    "message": "Paper references checked against arXiv, CVF, OpenReview and dblp",
@@ -75,16 +80,11 @@
    "date": "2026-12-07",
    "message": "Add a blog: Markdown posts, static pages, RSS feed",
    "repo": "PujaSridhar.github.io"
-  },
-  {
-   "date": "2026-12-04",
-   "message": "Regenerate embeddings for FinSight",
-   "repo": "PujaSridhar.github.io"
   }
  ],
  "login": "PujaSridhar",
- "prs_merged": 65,
- "prs_total": 69,
+ "prs_merged": 66,
+ "prs_total": 74,
  "repos": {
   "agent-blackbox": {
    "pushed_at": "2026-12-07T17:15:49Z",
@@ -191,11 +191,11 @@
    "stars": 0
   },
   "pujasridhar": {
-   "pushed_at": "2026-12-13T14:48:21Z",
+   "pushed_at": "2026-12-14T06:07:02Z",
    "stars": 1
   },
   "pujasridhar.github.io": {
-   "pushed_at": "2026-12-13T11:49:40Z",
+   "pushed_at": "2026-12-14T06:05:47Z",
    "stars": 10
   },
   "quarantine-wristband-": {
@@ -203,11 +203,11 @@
    "stars": 0
   },
   "reading-aid": {
-   "pushed_at": "2026-12-10T13:11:39Z",
+   "pushed_at": "2026-12-13T17:11:01Z",
    "stars": 0
   },
   "readmekit": {
-   "pushed_at": "2026-12-13T14:31:02Z",
+   "pushed_at": "2026-12-13T14:52:02Z",
    "stars": 0
   },
   "reprobot": {
@@ -240,7 +240,7 @@
  "stars": 11,
  "weeks": [
   {
-   "count": 49,
+   "count": 40,
    "start": "2026-06-14"
   },
   {
@@ -336,7 +336,7 @@
    "start": "2026-11-22"
   },
   {
-   "count": 77,
+   "count": 78,
    "start": "2026-11-29"
   },
   {
@@ -344,7 +344,7 @@
    "start": "2026-12-06"
   },
   {
-   "count": 10,
+   "count": 24,
    "start": "2026-12-13"
   }
  ]
