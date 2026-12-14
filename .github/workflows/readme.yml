@@ -12,4 +12,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: PujaSridhar/readmekit@v1
+      - uses: PujaSridhar/readmekit@main
