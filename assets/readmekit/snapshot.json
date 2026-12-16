@@ -4,46 +4,46 @@
    23,
    13,
    5,
-   65,
+   69,
    86,
-   87,
-   66,
-   55
+   86,
+   64,
+   54
   ],
   "sample": 400,
   "slot_hours": 3
  },
- "commits_30d": 231,
- "commits_year": 417,
- "generated": "2026-12-15",
+ "commits_30d": 235,
+ "commits_year": 421,
+ "generated": "2026-12-16",
  "languages": [
   {
    "name": "Python",
-   "share": 0.7022562152299631
+   "share": 0.7051794397919082
   },
   {
    "name": "JavaScript",
-   "share": 0.1652087392945317
+   "share": 0.16358673316289485
   },
   {
    "name": "TypeScript",
-   "share": 0.0651628895591883
+   "share": 0.06452312554384922
   },
   {
    "name": "Swift",
-   "share": 0.03903377440150655
+   "share": 0.038650543939906704
   },
   {
    "name": "Shell",
-   "share": 0.015182229145043753
+   "share": 0.015033171238843804
   },
   {
    "name": "C",
-   "share": 0.00576863993250249
+   "share": 0.005712003889023924
   },
   {
    "name": "other",
-   "share": 0.007387512437264111
+   "share": 0.007314982433573305
   }
  ],
  "last_commit": {
@@ -183,7 +183,7 @@
    "stars": 0
   },
   "openapply": {
-   "pushed_at": "2026-12-14T17:31:36Z",
+   "pushed_at": "2026-12-16T10:38:44Z",
    "stars": 0
   },
   "posthog-impact-dashboard": {
@@ -195,7 +195,7 @@
    "stars": 0
   },
   "pujasridhar": {
-   "pushed_at": "2026-12-14T17:50:46Z",
+   "pushed_at": "2026-12-15T21:58:18Z",
    "stars": 1
   },
   "pujasridhar.github.io": {
@@ -244,7 +244,7 @@
  "stars": 11,
  "weeks": [
   {
-   "count": 26,
+   "count": 18,
    "start": "2026-06-14"
   },
   {
@@ -348,7 +348,7 @@
    "start": "2026-12-06"
   },
   {
-   "count": 44,
+   "count": 48,
    "start": "2026-12-13"
   }
  ]
