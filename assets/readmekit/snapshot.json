@@ -3,47 +3,47 @@
   "counts": [
    22,
    13,
-   5,
-   72,
-   86,
-   91,
-   57,
+   6,
+   73,
+   87,
+   89,
+   56,
    54
   ],
   "sample": 400,
   "slot_hours": 3
  },
- "commits_30d": 184,
- "commits_year": 439,
- "generated": "2026-12-21",
+ "commits_30d": 189,
+ "commits_year": 444,
+ "generated": "2026-12-22",
  "languages": [
   {
    "name": "Python",
-   "share": 0.7167264441537617
+   "share": 0.708827814606579
   },
   {
    "name": "JavaScript",
-   "share": 0.1566936306570394
+   "share": 0.15352547648097542
   },
   {
    "name": "TypeScript",
-   "share": 0.0618042955398962
+   "share": 0.06055468803388352
   },
   {
    "name": "Swift",
-   "share": 0.03702191455087457
+   "share": 0.036273376574580206
   },
   {
    "name": "Shell",
-   "share": 0.015275650747239272
+   "share": 0.015733095264093673
   },
   {
-   "name": "C",
-   "share": 0.005471315493580022
+   "name": "Kotlin",
+   "share": 0.012859775937026762
   },
   {
    "name": "other",
-   "share": 0.0070067488576087845
+   "share": 0.012225773102861427
   }
  ],
  "last_commit": {
@@ -183,11 +183,11 @@
    "stars": 0
   },
   "openapply": {
-   "pushed_at": "2026-12-21T02:31:51Z",
+   "pushed_at": "2026-12-22T07:40:01Z",
    "stars": 0
   },
   "patch-race": {
-   "pushed_at": "2026-12-20T17:43:07Z",
+   "pushed_at": "2026-12-21T11:40:40Z",
    "stars": 0
   },
   "posthog-impact-dashboard": {
@@ -199,7 +199,7 @@
    "stars": 0
   },
   "pujasridhar": {
-   "pushed_at": "2026-12-20T08:34:07Z",
+   "pushed_at": "2026-12-21T09:23:44Z",
    "stars": 1
   },
   "pujasridhar.github.io": {
@@ -211,7 +211,7 @@
    "stars": 0
   },
   "reading-aid": {
-   "pushed_at": "2026-12-21T02:31:40Z",
+   "pushed_at": "2026-12-22T08:02:22Z",
    "stars": 0
   },
   "readmekit": {
@@ -352,7 +352,7 @@
    "start": "2026-12-13"
   },
   {
-   "count": 16,
+   "count": 21,
    "start": "2026-12-20"
   }
  ]
