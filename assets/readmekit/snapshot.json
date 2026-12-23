@@ -4,46 +4,46 @@
    22,
    13,
    6,
-   73,
-   87,
-   89,
-   56,
+   74,
+   88,
+   90,
+   53,
    54
   ],
   "sample": 400,
   "slot_hours": 3
  },
- "commits_30d": 189,
- "commits_year": 444,
- "generated": "2026-12-22",
+ "commits_30d": 193,
+ "commits_year": 448,
+ "generated": "2026-12-23",
  "languages": [
   {
    "name": "Python",
-   "share": 0.708827814606579
+   "share": 0.7097472049320666
   },
   {
    "name": "JavaScript",
-   "share": 0.15352547648097542
+   "share": 0.15298615158495224
   },
   {
    "name": "TypeScript",
-   "share": 0.06055468803388352
+   "share": 0.060341963399665334
   },
   {
    "name": "Swift",
-   "share": 0.036273376574580206
+   "share": 0.036145950589669365
   },
   {
    "name": "Shell",
-   "share": 0.015733095264093673
+   "share": 0.015781304336762822
   },
   {
    "name": "Kotlin",
-   "share": 0.012859775937026762
+   "share": 0.012814600390406801
   },
   {
    "name": "other",
-   "share": 0.012225773102861427
+   "share": 0.012182824766476875
   }
  ],
  "last_commit": {
@@ -163,7 +163,7 @@
    "stars": 0
   },
   "magicgarment": {
-   "pushed_at": "2026-12-09T09:14:36Z",
+   "pushed_at": "2026-12-23T08:51:24Z",
    "stars": 0
   },
   "monsters-ink.": {
@@ -183,11 +183,11 @@
    "stars": 0
   },
   "openapply": {
-   "pushed_at": "2026-12-22T07:40:01Z",
+   "pushed_at": "2026-12-22T11:20:44Z",
    "stars": 0
   },
   "patch-race": {
-   "pushed_at": "2026-12-21T11:40:40Z",
+   "pushed_at": "2026-12-22T10:50:51Z",
    "stars": 0
   },
   "posthog-impact-dashboard": {
@@ -199,7 +199,7 @@
    "stars": 0
   },
   "pujasridhar": {
-   "pushed_at": "2026-12-21T09:23:44Z",
+   "pushed_at": "2026-12-22T09:21:25Z",
    "stars": 1
   },
   "pujasridhar.github.io": {
@@ -211,7 +211,7 @@
    "stars": 0
   },
   "reading-aid": {
-   "pushed_at": "2026-12-22T08:02:22Z",
+   "pushed_at": "2026-12-22T10:51:28Z",
    "stars": 0
   },
   "readmekit": {
@@ -352,7 +352,7 @@
    "start": "2026-12-13"
   },
   {
-   "count": 21,
+   "count": 25,
    "start": "2026-12-20"
   }
  ]
