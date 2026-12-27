@@ -4,53 +4,58 @@
    19,
    13,
    8,
-   77,
-   89,
-   92,
-   55,
-   47
+   75,
+   90,
+   91,
+   54,
+   50
   ],
   "sample": 400,
   "slot_hours": 3
  },
- "commits_30d": 220,
- "commits_year": 470,
+ "commits_30d": 237,
+ "commits_year": 477,
  "generated": "2026-12-27",
  "languages": [
   {
    "name": "Python",
-   "share": 0.7141495171686152
+   "share": 0.7156657988719899
   },
   {
    "name": "JavaScript",
-   "share": 0.14661291270073276
+   "share": 0.14552538760368824
   },
   {
    "name": "TypeScript",
-   "share": 0.057815543527500686
+   "share": 0.05738668734132171
   },
   {
    "name": "Swift",
-   "share": 0.03463257842338469
+   "share": 0.034375685646909585
   },
   {
    "name": "Kotlin",
-   "share": 0.017916621292505333
+   "share": 0.017783721843535143
   },
   {
    "name": "Shell",
-   "share": 0.015677362894763913
+   "share": 0.01616513419780925
   },
   {
    "name": "other",
-   "share": 0.013195463992497417
+   "share": 0.013097584494746217
   }
  ],
  "last_commit": {
-  "date": "2026-12-26T14:06:02.000Z",
+  "date": "2026-12-27T21:54:20.000+05:30",
   "repo": "PujaSridhar.github.io"
  },
  "log": [
+  {
+   "date": "2026-12-27",
+   "message": "Rebuild Cogsworth index for four new projects",
+   "repo": "PujaSridhar.github.io"
+  },
   {
    "date": "2026-12-26",
    "message": "Replace photo favicon with plum terminal icon",
@@ -67,11 +72,6 @@
    "repo": "silhouette"
   },
   {
-   "date": "2026-12-13",
-   "message": "Blog: date the FinSight post 13 December, the day it went live",
-   "repo": "PujaSridhar.github.io"
-  },
-  {
    "date": "2026-12-08",
    "message": "Paper references checked against arXiv, CVF, OpenReview and dblp",
    "repo": "magicgarment"
@@ -83,8 +83,8 @@
   }
  ],
  "login": "PujaSridhar",
- "prs_merged": 74,
- "prs_total": 82,
+ "prs_merged": 79,
+ "prs_total": 89,
  "repos": {
   "agent-blackbox": {
    "pushed_at": "2026-12-07T17:15:49Z",
@@ -199,15 +199,19 @@
    "stars": 0
   },
   "pujasridhar": {
-   "pushed_at": "2026-12-26T08:54:19Z",
+   "pushed_at": "2026-12-27T16:40:31Z",
    "stars": 1
   },
   "pujasridhar.github.io": {
-   "pushed_at": "2026-12-26T14:06:04Z",
+   "pushed_at": "2026-12-27T16:34:50Z",
    "stars": 10
   },
   "quarantine-wristband-": {
    "pushed_at": "2022-04-03T11:47:53Z",
+   "stars": 0
+  },
+  "rag-adaptive-attacks": {
+   "pushed_at": "2026-12-27T12:51:49Z",
    "stars": 0
   },
   "reading-aid": {
@@ -243,7 +247,7 @@
    "stars": 0
   }
  },
- "repos_total": 39,
+ "repos_total": 40,
  "since": "2022",
  "stars": 11,
  "weeks": [
@@ -352,7 +356,7 @@
    "start": "2026-12-20"
   },
   {
-   "count": 0,
+   "count": 17,
    "start": "2026-12-27"
   }
  ]
