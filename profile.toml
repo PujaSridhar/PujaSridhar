@@ -58,6 +58,30 @@ blurb = "Reads the trace a coding agent already writes and shows cost and wasted
 metric = "82% of its flags matched a published study's waste labels (5,763 runs)"
 
 [[profile.projects]]
+name = "FinSight"
+repo = "PujaSridhar/finsight"
+blurb = "A Mistral-7B fine-tune that reads an earnings press release and returns its key figures as JSON."
+metric = "94% fully right on 100 releases from unseen companies, against 14% for base Mistral"
+
+[[profile.projects]]
+name = "Patch Race"
+repo = "PujaSridhar/patch-race"
+blurb = "Several models race to fix one failing test; the first fix your own tests prove wins."
+metric = "A 7B model on a laptop fixed the quick_cart demo in 19.7 s"
+
+[[profile.projects]]
+name = "OpenApply"
+repo = "PujaSridhar/openapply"
+blurb = "A free job search agent you run yourself: it scores, drafts and pre-fills, and you press Submit."
+metric = "Drafts may reword your resume, never add to it"
+
+[[profile.projects]]
+name = "Notary"
+repo = "PujaSridhar/Notary"
+blurb = "An admission gate for agent memory: a lesson is kept only if it helps and breaks nothing."
+metric = "Plain-code gate, no LLM judge; every admitted lesson can be rolled back"
+
+[[profile.projects]]
 name = "Causal Crew"
 repo = "PujaSridhar/CausalCrew"
 blurb = "Checks whether a moved metric is real, then sends an investigator agent after each lead."
