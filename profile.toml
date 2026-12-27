@@ -83,7 +83,8 @@ metric = "15 to 25 seconds per contract"
 
 [[profile.links]]
 label = "portfolio"
-url = "https://PujaSridhar.github.io"
+# ?from=github makes the site replay this session's commands for visitors from here.
+url = "https://PujaSridhar.github.io/?from=github"
 
 [[profile.links]]
 label = "blog"
