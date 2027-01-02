@@ -3,54 +3,64 @@
   "counts": [
    19,
    13,
-   8,
-   75,
-   90,
-   92,
+   9,
+   73,
+   93,
+   91,
    54,
-   49
+   48
   ],
   "sample": 400,
   "slot_hours": 3
  },
- "commits_30d": 194,
- "commits_year": 0,
- "generated": "2027-01-01",
+ "commits_30d": 184,
+ "commits_year": 5,
+ "generated": "2027-01-02",
  "languages": [
   {
    "name": "Python",
-   "share": 0.7104606822113423
+   "share": 0.7152592885606468
   },
   {
    "name": "JavaScript",
-   "share": 0.1517400761469924
+   "share": 0.14906176041570676
   },
   {
    "name": "TypeScript",
-   "share": 0.05696930760506704
+   "share": 0.055963760510103856
   },
   {
    "name": "Swift",
-   "share": 0.03412566747590864
+   "share": 0.033523326193617406
   },
   {
    "name": "Kotlin",
-   "share": 0.01765437886389017
+   "share": 0.017342767048225672
   },
   {
    "name": "Shell",
-   "share": 0.016047563385473043
+   "share": 0.01607627284353234
   },
   {
    "name": "other",
-   "share": 0.013002324311326391
+   "share": 0.012772824428167191
   }
  ],
  "last_commit": {
-  "date": "2026-12-27T22:11:58.000+05:30",
-  "repo": "PujaSridhar.github.io"
+  "date": "2027-01-02T14:14:15.000+05:30",
+  "repo": "silhouette"
  },
  "log": [
+  {
+   "date": "2027-01-02",
+   "message": "Contrast labelling: one-change pairs, hidden repeats, top 3",
+   "repo": "silhouette"
+  },
+  {
+   "date": "2027-01-02",
+   "message": "Fit tooling: weight floor, safe --write",
+   "repo": "silhouette"
+  },
   {
    "date": "2026-12-27",
    "message": "Replay the README's commands for visitors from GitHub",
@@ -60,16 +70,6 @@
    "date": "2026-12-27",
    "message": "Rebuild Cogsworth index for four new projects",
    "repo": "PujaSridhar.github.io"
-  },
-  {
-   "date": "2026-12-24",
-   "message": "Three hard rules from the first expert labels",
-   "repo": "silhouette"
-  },
-  {
-   "date": "2026-12-24",
-   "message": "Let a single rating dimension be absent",
-   "repo": "silhouette"
   },
   {
    "date": "2026-12-08",
@@ -83,8 +83,8 @@
   }
  ],
  "login": "PujaSridhar",
- "prs_merged": 82,
- "prs_total": 89,
+ "prs_merged": 84,
+ "prs_total": 91,
  "repos": {
   "agent-blackbox": {
    "pushed_at": "2026-12-07T17:15:49Z",
@@ -199,7 +199,7 @@
    "stars": 0
   },
   "pujasridhar": {
-   "pushed_at": "2026-12-31T09:42:49Z",
+   "pushed_at": "2027-01-01T10:00:32Z",
    "stars": 1
   },
   "pujasridhar.github.io": {
@@ -211,7 +211,7 @@
    "stars": 0
   },
   "rag-adaptive-attacks": {
-   "pushed_at": "2026-12-27T12:51:49Z",
+   "pushed_at": "2027-01-02T07:41:21Z",
    "stars": 0
   },
   "reading-aid": {
@@ -239,7 +239,7 @@
    "stars": 0
   },
   "silhouette": {
-   "pushed_at": "2026-12-26T14:04:57Z",
+   "pushed_at": "2027-01-02T08:44:22Z",
    "stars": 0
   },
   "wellness-engine": {
@@ -356,7 +356,7 @@
    "start": "2026-12-20"
   },
   {
-   "count": 22,
+   "count": 29,
    "start": "2026-12-27"
   }
  ]
